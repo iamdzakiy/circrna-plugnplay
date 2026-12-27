@@ -1,0 +1,8 @@
+urutan_uji,panjang_nt,identitas,gerbang
+IRES rujukan (tanpa perubahan),189,1.0,Lolos
+5% mutasi titik acak,189,0.952,Lolos
+10% mutasi titik acak,189,0.905,Lolos
+30% mutasi titik acak,189,0.714,Lolos
+IRES teracak (komposisi sama),189,0.069,Ditolak
+Urutan acak 189 nt,189,0.392,Ditolak
+IRES CVB3 AF169665.1 (660 nt),660,0.221,Ditolak
